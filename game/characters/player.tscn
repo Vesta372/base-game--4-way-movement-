@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://ois4dl3ku1l5"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qrxi2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xln5q"]
+
+[node name="Player" type="CharacterBody2D" unique_id=2089294293]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2119106801]
+sprite_frames = SubResource("SpriteFrames_qrxi2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1395072356]
+shape = SubResource("RectangleShape2D_xln5q")
